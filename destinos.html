@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polar Viajes | Destinos</title>
+    <meta name="description" content="Explora nuestra galería de destinos organizados por categorías.">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/destinos.css">
+    <script src="js/theme.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="assets/icons/icono-pagina-viaje.jpeg" alt="Polar Viajes Logo" class="logo-img"> Polar Viajes
+            </a>
+            
+            <nav aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="destinos.html" class="nav-link" aria-haspopup="true" aria-expanded="false" style="color: var(--color-primary);">Destinos ▾</a>
+                        <div class="mega-menu" role="menu">
+                            <div class="mega-column">
+                                <h3>Categorías</h3>
+                                <ul>
+                                    <li><label for="filter-playa" style="cursor:pointer">Sol y Playa</label></li>
+                                    <li><label for="filter-cultural" style="cursor:pointer">Cultural</label></li>
+                                    <li><label for="filter-aventura" style="cursor:pointer">Naturaleza y Aventura</label></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="agencias.html" class="nav-link">Agencias</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="precios.html" class="nav-link">Precios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="blog.html" class="nav-link">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contacto.html" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <button id="themeToggle" class="theme-toggle" aria-label="Alternar modo oscuro">
+                🌙
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="destinos-header">
+            <div class="container">
+                <h1>Explora Nuestros Destinos</h1>
+                <p>Usa los filtros para encontrar tu próximo viaje ideal.</p>
+            </div>
+        </section>
+
+        <section class="filter-container container">
+            <input type="radio" name="category" id="filter-all" class="filter-input" checked>
+            <input type="radio" name="category" id="filter-playa" class="filter-input">
+            <input type="radio" name="category" id="filter-cultural" class="filter-input">
+            <input type="radio" name="category" id="filter-aventura" class="filter-input">
+            <input type="radio" name="category" id="filter-gastronomico" class="filter-input">
+
+            <div class="filter-labels">
+                <label for="filter-all" class="filter-label">Todos</label>
+                <label for="filter-playa" class="filter-label">Sol y Playa</label>
+                <label for="filter-cultural" class="filter-label">Cultural</label>
+                <label for="filter-aventura" class="filter-label">Aventura</label>
+                <label for="filter-gastronomico" class="filter-label">Gastronómico</label>
+            </div>
+
+            <div class="masonry-grid">
+                <article class="dest-item tall" data-category="cultural">
+                    <img src="assets/images/paris.JPG" alt="París" class="dest-img" loading="lazy">
+                    <div class="dest-overlay">
+                        <h3>París, Francia</h3>
+                        <p>Arte, historia y romance.</p>
+                        <a href="#" class="btn" style="margin-top: 15px;">Ver más</a>
+                    </div>
+                </article>
+
+                <article class="dest-item medium" data-category="playa">
+                    <img src="assets/images/maldivas.jpg" alt="Playa del Carmen" class="dest-img" loading="lazy">
+                    <div class="dest-overlay">
+                        <h3>Maldivas</h3>
+                        <p>Paraíso de aguas cristalinas.</p>
+                    </div>
+                </article>
+
+                <article class="dest-item medium" data-category="aventura">
+                    <img src="assets/images/patagonia.jpg" alt="Montaña" class="dest-img" loading="lazy">
+                    <div class="dest-overlay">
+                        <h3>Patagonia, Argentina</h3>
+                        <p>Paisajes imponentes.</p>
+                    </div>
+                </article>
+
+                <article class="dest-item tall" data-category="aventura cultural">
+                    <img src="assets/images/machupicchu.jpg" alt="Machu Picchu" class="dest-img" loading="lazy">
+                    <div class="dest-overlay">
+                        <h3>Machu Picchu, Perú</h3>
+                        <p>Legado inca en las alturas.</p>
+                    </div>
+                </article>
+
+                <article class="dest-item medium" data-category="gastronomico cultural">
+                    <img src="assets/images/roma.jpg" alt="Italia" class="dest-img" loading="lazy">
+                    <div class="dest-overlay">
+                        <h3>Roma, Italia</h3>
+                        <p>Historia y sabor inigualable.</p>
+                    </div>
+                </article>
+
+                <article class="dest-item medium" data-category="playa">
+                    <img src="assets/images/bali.jpg" alt="Playa" class="dest-img" loading="lazy">
+                    <div class="dest-overlay">
+                        <h3>Bali</h3>
+                        <p>Sol, playa y relax.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Acerca de Nosotros</h3>
+                <p>Somos tu mejor opción para planificar viajes inolvidables. Descubre destinos, agencias y precios en un solo lugar.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><img src="assets/icons/facebook.png" alt="Facebook" class="logo-img"></a>
+                    <a href="#" aria-label="X"><img src="assets/icons/x.png" alt="X" class="logo-img"></a>
+                    <a href="#" aria-label="Instagram"><img src="assets/icons/instagram.png" alt="Instagram" class="logo-img"></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Suscríbete al Newsletter</h3>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Tu correo electrónico" required aria-label="Correo electrónico para newsletter">
+                    <button type="submit" class="btn">Suscribir</button>
+                </form>
+            </div>
+
+            <div class="footer-section">
+                <h3>Nuestra Ubicación</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-65.34211158752443%2C-24.195392656910793%2C-65.26417732238771%2C-24.16104271816553&amp;layer=mapnik" 
+                        title="Mapa de Ubicación" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; Luciano Apaza - PYSW 2026. Todos los derechos reservados. TP Desarrollo Web HTML5 y CSS3.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

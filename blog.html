@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polar Viajes | Blog de Destinos</title>
+    <meta name="description" content="Artículos, noticias y guías de viaje al estilo revista.">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/blog.css">
+    <link rel="stylesheet" href="css/effects.css">
+    <script src="js/theme.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo"><img src="assets/icons/icono-pagina-viaje.jpeg" alt="Polar Viajes Logo" class="logo-img"> Polar Viajes</a>
+            <nav aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="destinos.html" class="nav-link">Destinos</a></li>
+                    <li class="nav-item"><a href="agencias.html" class="nav-link">Agencias</a></li>
+                    <li class="nav-item"><a href="precios.html" class="nav-link">Precios</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link" style="color: var(--color-primary);">Blog</a></li>
+                    <li class="nav-item"><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            <button id="themeToggle" class="theme-toggle" aria-label="Alternar modo oscuro">🌙</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="blog-header">
+            <h1>El Viajero Diario</h1>
+            <p>Noticias, Crónicas y Descubrimientos del Mundo</p>
+        </section>
+
+        <section class="news-ticker-container">
+            <h3>Último Minuto</h3>
+            <div class="scroll-snap-container">
+                <div class="snap-item">
+                    <h4>Nuevos Vuelos a Japón</h4>
+                    <p>Aerolíneas anuncian rutas directas con descuentos del 20%.</p>
+                </div>
+                <div class="snap-item">
+                    <h4>Apertura de Fronteras</h4>
+                    <p>Países nórdicos eliminan restricciones para turistas latinos.</p>
+                </div>
+                <div class="snap-item">
+                    <h4>Festival en Río</h4>
+                    <p>Fechas confirmadas para el gran carnaval de febrero próximo.</p>
+                </div>
+                <div class="snap-item">
+                    <h4>Turismo Sostenible</h4>
+                    <p>Crece un 40% la demanda de alojamientos ecológicos.</p>
+                </div>
+            </div>
+        </section>
+
+        <input type="radio" name="blog-cat" id="cat-all" class="filter-input" checked>
+        <input type="radio" name="blog-cat" id="cat-reportajes" class="filter-input">
+        <input type="radio" name="blog-cat" id="cat-guias" class="filter-input">
+        <input type="radio" name="blog-cat" id="cat-gastronomia" class="filter-input">
+
+        <div class="filter-labels">
+            <label for="cat-all" class="filter-label">Todos</label>
+            <label for="cat-reportajes" class="filter-label">Reportajes</label>
+            <label for="cat-guias" class="filter-label">Guías Rápidas</label>
+            <label for="cat-gastronomia" class="filter-label">Gastronomía</label>
+        </div>
+
+        <section class="newspaper-grid">
+            
+            <div class="article-main">
+                <article class="article-card reveal-on-scroll" data-category="reportajes">
+                    <div class="article-img-wrapper">
+                        <img src="assets/images/mediterraneo.jpg" alt="Vista aérea de una ciudad exótica" class="article-img" loading="lazy">
+                    </div>
+                    <h2 class="article-title">Renacimiento en el Mediterráneo: Rutas Ocultas</h2>
+                    <div class="article-meta">Por Elena Gómez | 13 Abril 2026 | Categoría: Reportajes</div>
+                    <div class="article-excerpt">
+                        <p>Lejos del bullicio de las capitales saturadas, existe un mundo paralelo donde el tiempo parece haberse detenido. Durante nuestra última expedición por las costas menos conocidas del sur de Europa, descubrimos pueblos pesqueros intactos, acantilados escarpados y una gastronomía que respeta las tradiciones centenarias.</p>
+                        <p>Los lugareños, celosos guardianes de su patrimonio, han comenzado a abrir sus puertas al turismo responsable. Aquí no encontrarás grandes cadenas hoteleras, sino pequeñas casas de huéspedes administradas por familias. Es un viaje a la esencia misma de la cultura mediterránea, donde cada piedra cuenta una historia y cada atardecer es un espectáculo privado.</p>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">Europa</span>
+                        <span class="tag">Cultura</span>
+                        <span class="tag">Slow Travel</span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="article-sidebar">
+                <article class="article-card reveal-on-scroll" style="animation-delay: 0.2s;" data-category="guias">
+                    <img src="assets/images/lagos.jpg" alt="Lago en las montañas" class="article-img" loading="lazy">
+                    <h3 class="article-title">Los 5 Lagos más Puros del Planeta</h3>
+                    <div class="article-meta">Guías Rápidas</div>
+                    <p class="article-excerpt">Desde las Rocallosas canadienses hasta los Andes, una lista definitiva de reservas de agua prístina que debes visitar antes de que cambien.</p>
+                    <a href="#" class="btn" style="align-self: flex-start; padding: 5px 15px; margin-top: 10px;">Leer Más</a>
+                </article>
+
+                <article class="article-card reveal-on-scroll" style="animation-delay: 0.4s;" data-category="gastronomia">
+                    <img src="assets/images/asia.jpg" alt="Plato de comida" class="article-img" loading="lazy">
+                    <h3 class="article-title">Street Food en Asia: Guía de Supervivencia</h3>
+                    <div class="article-meta">Gastronomía</div>
+                    <p class="article-excerpt">Cómo disfrutar de los mejores puestos callejeros en Bangkok y Tokio sin afectar tu estómago.</p>
+                    <a href="#" class="btn" style="align-self: flex-start; padding: 5px 15px; margin-top: 10px;">Leer Más</a>
+                </article>
+            </div>
+
+            <div class="comments-section">
+                <h3>Comentarios de Lectores (2)</h3>
+                
+                <div class="comment reveal-on-scroll">
+                    <div class="avatar-css">ML</div>
+                    <div class="comment-content">
+                        <h4>Martín López</h4>
+                        <span class="comment-date">Hace 2 horas</span>
+                        <p>Excelente reportaje. Tuve la oportunidad de visitar el sur de Italia el año pasado y es exactamente como lo describen. Ojalá se mantenga así de auténtico.</p>
+                    </div>
+                </div>
+
+                <div class="comment reveal-on-scroll">
+                    <div class="avatar-css" style="background-image: linear-gradient(135deg, #ef4444, #f59e0b);">SR</div>
+                    <div class="comment-content">
+                        <h4>Sofía Ramírez</h4>
+                        <span class="comment-date">Hace 5 horas</span>
+                        <p>¡Me encantaron las fotos! Definitivamente agregaré estos destinos a mi lista para el próximo verano. ¿Podrían hacer un artículo sobre presupuestos?</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <p>&copy; Luciano Apaza - PYSW 2026. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

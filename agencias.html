@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polar Viajes | Agencias</title>
+    <meta name="description" content="Conoce las agencias de viaje asociadas y califícalas.">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/agencias.css">
+    <link rel="stylesheet" href="css/effects.css">
+    <script src="js/theme.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo"><img src="assets/icons/icono-pagina-viaje.jpeg" alt="Polar Viajes Logo" class="logo-img"> Polar Viajes</a>
+            <nav aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="destinos.html" class="nav-link">Destinos</a></li>
+                    <li class="nav-item"><a href="agencias.html" class="nav-link" style="color: var(--color-primary);">Agencias</a></li>
+                    <li class="nav-item"><a href="precios.html" class="nav-link">Precios</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            <button id="themeToggle" class="theme-toggle" aria-label="Alternar modo oscuro">🌙</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="agencias-header">
+            <h1>Nuestras Agencias Aliadas</h1>
+            <p>Trabajamos con las mejores agencias para garantizarte una experiencia inolvidable.</p>
+        </section>
+
+        <section class="agencias-grid">
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="assets/images/globaltrips.png" alt="Agencia Global Trips" loading="lazy">
+                        <div class="flip-card-front-content">
+                            <h3>Global Trip</h3>
+                            <p>Especialistas en viajes internacionales y cruceros.</p>
+                            <p class="text-muted" style="margin-top: auto; font-size: 0.9rem;">(Pasa el cursor para más detalles)</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Contactar a Global Trip</h3>
+                        <p>📍 Av. Libertad 123, Buenos Aires</p>
+                        <p>📞 +54 11 1234-5678</p>
+                        <p>✉️ info@globaltrips.com</p>
+                        <a href="contacto.html" class="btn">Solicitar Asesoría</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="assets/images/ecoaventuras.png" alt="EcoAventura" loading="lazy">
+                        <div class="flip-card-front-content">
+                            <h3>EcoAventuras</h3>
+                            <p>Tu mejor opción para turismo de naturaleza y montaña.</p>
+                            <p class="text-muted" style="margin-top: auto; font-size: 0.9rem;">(Pasa el cursor para más detalles)</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Contactar a EcoAventuras</h3>
+                        <p>📍 San Martín 456, Mendoza</p>
+                        <p>📞 +54 261 8765-4321</p>
+                        <p>✉️ eco@aventura.com</p>
+                        <a href="contacto.html" class="btn">Solicitar Asesoría</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="assets/images/skyhigh.jpeg" alt="SkyHigh Vuelos" loading="lazy">
+                        <div class="flip-card-front-content">
+                            <h3>SkyHigh Vuelos</h3>
+                            <p>Las mejores tarifas en tickets aéreos a nivel mundial.</p>
+                            <p class="text-muted" style="margin-top: auto; font-size: 0.9rem;">(Pasa el cursor para más detalles)</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Contactar a SkyHigh</h3>
+                        <p>📍 Belgrano 789, Córdoba</p>
+                        <p>📞 +54 351 9876-5432</p>
+                        <p>✉️ ventas@skyhigh.com</p>
+                        <a href="contacto.html" class="btn">Solicitar Asesoría</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="rating-section">
+            <h2>¿Cómo calificarías nuestra red de agencias?</h2>
+            <div class="rating-container">
+                <div class="rating">
+                    <input type="radio" id="star5" name="rate" value="5">
+                    <label for="star5" title="5 estrellas"></label>
+                    <input type="radio" id="star4" name="rate" value="4">
+                    <label for="star4" title="4 estrellas"></label>
+                    <input type="radio" id="star3" name="rate" value="3">
+                    <label for="star3" title="3 estrellas"></label>
+                    <input type="radio" id="star2" name="rate" value="2">
+                    <label for="star2" title="2 estrellas"></label>
+                    <input type="radio" id="star1" name="rate" value="1">
+                    <label for="star1" title="1 estrella"></label>
+                </div>
+                <div class="rating-feedback"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Acerca de Nosotros</h3>
+                <p>Somos tu mejor opción para planificar viajes inolvidables. Descubre destinos, agencias y precios en un solo lugar.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; Luciano Apaza - PYSW 2026. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

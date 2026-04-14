@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polar Viajes | Comparador de Precios</title>
+    <meta name="description" content="Compara precios y beneficios de nuestros diferentes destinos y paquetes.">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/precios.css">
+    <script src="js/theme.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo"><img src="assets/icons/icono-pagina-viaje.jpeg" alt="Polar Viajes Logo" class="logo-img"> Polar Viajes</a>
+            
+            <nav aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="destinos.html" class="nav-link">Destinos</a></li>
+                    <li class="nav-item"><a href="agencias.html" class="nav-link">Agencias</a></li>
+                    <li class="nav-item"><a href="precios.html" class="nav-link" style="color: var(--color-primary);">Precios</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <button id="themeToggle" class="theme-toggle" aria-label="Alternar modo oscuro">🌙</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="precios-header">
+            <h1>Comparador de Destinos</h1>
+            <p>Encuentra el paquete que mejor se adapte a tus necesidades.</p>
+        </section>
+
+        <div class="table-container">
+            <table class="pricing-table">
+                <thead>
+                    <tr>
+                        <th>Paquete / Destino</th>
+                        <th>Duración</th>
+                        <th>Alojamiento</th>
+                        <th>Precio Base</th>
+                        <th>Beneficios Extra</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="Paquete / Destino">Básico - Playa del Carmen</td>
+                        <td data-label="Duración">5 Días</td>
+                        <td data-label="Alojamiento">3 Estrellas</td>
+                        <td data-label="Precio Base">USD 500</td>
+                        <td data-label="Beneficios Extra">Ninguno</td>
+                    </tr>
+                    <tr>
+                        <td data-label="Paquete / Destino">Cultural - Roma</td>
+                        <td data-label="Duración">7 Días</td>
+                        <td data-label="Alojamiento">4 Estrellas</td>
+                        <td data-label="Precio Base">USD 900</td>
+                        <td data-label="Beneficios Extra">
+                            <span class="tooltip" data-tooltip="Incluye entradas a museos principales">Tours Guiados</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-label="Paquete / Destino">Premium - París</td>
+                        <td data-label="Duración">10 Días</td>
+                        <td data-label="Alojamiento">5 Estrellas</td>
+                        <td data-label="Precio Base">USD 1,500</td>
+                        <td data-label="Beneficios Extra">
+                            <span class="tooltip" data-tooltip="Acceso ilimitado a áreas exclusivas">Pase VIP</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-label="Paquete / Destino">Aventura - Patagonia</td>
+                        <td data-label="Duración">8 Días</td>
+                        <td data-label="Alojamiento">Cabañas / Glamping</td>
+                        <td data-label="Precio Base">UDS 1,100</td>
+                        <td data-label="Beneficios Extra">
+                            <span class="tooltip" data-tooltip="Seguro para deportes de riesgo">Seguro Extendido</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Acerca de Nosotros</h3>
+                <p>Somos tu mejor opción para planificar viajes inolvidables. Descubre destinos, agencias y precios en un solo lugar.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; Luciano Apaza - PYSW 2026. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polar Viajes | Contacto Avanzado</title>
+    <meta name="description" content="Formulario de contacto para solicitar información sobre viajes y agencias.">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages/contacto.css">
+    <link rel="stylesheet" href="css/effects.css">
+    <script src="js/theme.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo"><img src="assets/icons/icono-pagina-viaje.jpeg" alt="Polar Viajes Logo" class="logo-img"> Polar Viajes</a>
+            <nav aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li class="nav-item"><a href="destinos.html" class="nav-link">Destinos</a></li>
+                    <li class="nav-item"><a href="agencias.html" class="nav-link">Agencias</a></li>
+                    <li class="nav-item"><a href="precios.html" class="nav-link">Precios</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contacto.html" class="nav-link" style="color: var(--color-primary);">Contacto</a></li>
+                </ul>
+            </nav>
+            <button id="themeToggle" class="theme-toggle" aria-label="Alternar modo oscuro">🌙</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="contacto-container">
+            <div class="contacto-header">
+                <h1>Contáctanos</h1>
+                <p>Déjanos tus datos y nos comunicaremos contigo a la brevedad.</p>
+            </div>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo *</label>
+                    <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{3,}">
+                    <span class="error-message">Mínimo 3 caracteres, solo letras.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico *</label>
+                    <input type="email" id="email" placeholder="Ej: correo@dominio.com" required>
+                    <span class="error-message">Ingresa un correo válido.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" placeholder=" " pattern="[0-9]{8,15}">
+                    <span class="error-message">Solo números, entre 8 y 15 dígitos.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="agencia">Agencia de Interés</label>
+                    <select id="agencia">
+                        <option value="">Selecciona una agencia (Opcional)</option>
+                        <option value="global">Global Trips</option>
+                        <option value="eco">EcoAventura</option>
+                        <option value="sky">SkyHigh Vuelos</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea id="mensaje" placeholder="Escribe tu consulta aquí..." required minlength="10"></textarea>
+                    <span class="error-message">El mensaje debe tener al menos 10 caracteres.</span>
+                </div>
+
+                <div class="submit-btn-wrapper">
+                    <a href="#success-modal" class="btn btn-submit" aria-label="Enviar formulario">
+                        <span class="btn-text">Enviar Mensaje</span>
+                        <div class="spinner"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div id="success-modal" class="modal-overlay">
+            <div class="modal-content">
+                <div class="modal-loading">
+                    <div class="spinner-blue"></div>
+                    <p>Enviando datos...</p>
+                </div>
+                
+                <div class="modal-success">
+                    <div class="modal-icon">✓</div>
+                    <h2>¡Mensaje Enviado!</h2>
+                    <p>Hemos recibido tus datos correctamente. Un asesor se comunicará contigo pronto.</p>
+                    <a href="#" class="btn btn-close-modal">Cerrar y Volver</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-section">
+                <p>&copy; Luciano Apaza - PYSW 2026. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
